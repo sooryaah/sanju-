@@ -1,6 +1,6 @@
 import './style.css';
 
-const weddingDate = new Date('2026-08-02T11:00:00+05:30').getTime();
+const weddingDate = new Date('2026-08-02T17:00:00+05:30').getTime();
 const previous: Record<string, string | null> = { d: null, h: null, m: null, s: null };
 
 function setNum(id: string, value: number, key: string) {
